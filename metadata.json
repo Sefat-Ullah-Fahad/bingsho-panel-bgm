@@ -1,0 +1,6 @@
+{
+  "name": "The Crazy Crew",
+  "description": "Meet The Crazy Crew — an interactive team music showcase where every member has a story and a personal soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

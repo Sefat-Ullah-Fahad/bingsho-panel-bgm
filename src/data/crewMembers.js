@@ -165,6 +165,7 @@ export const CREW_MEMBERS = [
     youtubeId: 'Gxoi5MOUV24',
     youtubeUrl: 'https://youtu.be/Gxoi5MOUV24?si=cXvW2Gv288rFCtki',
   },
+  /*
   {
     id: 'murgirbaccha',
     name: 'Murgirbaccha',
@@ -179,6 +180,7 @@ export const CREW_MEMBERS = [
     youtubeId: '0Gf7LjkTSog',
     youtubeUrl: 'https://youtube.com/shorts/0Gf7LjkTSog?si=SxIJZlr2zMRumzM4',
   },
+  */
   {
     id: 'porosh',
     name: 'Porosh>ポ',

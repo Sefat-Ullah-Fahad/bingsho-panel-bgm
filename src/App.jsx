@@ -17,6 +17,7 @@ export default function App() {
   const [isIdleDismissed, setIsIdleDismissed] = useState(false);
   const [clipFinished, setClipFinished] = useState(false);
   const [playbackError, setPlaybackError] = useState(null);
+  const [autoplayBlocked, setAutoplayBlocked] = useState(false);
 
   const playableMembers = CREW_MEMBERS.filter((m) => Boolean(m.youtubeId));
 
@@ -29,6 +30,7 @@ export default function App() {
     setIsIdleDismissed(false);
     setClipFinished(false);
     setPlaybackError(null);
+    setAutoplayBlocked(false);
     crewAudioEngine.playMember(member, 0);
   }, []);
 
@@ -118,6 +120,7 @@ export default function App() {
       setIsMinimized(false);
       setClipFinished(false);
       setPlaybackError(null);
+      setAutoplayBlocked(false);
     } else {
       setIsIdleDismissed(true);
     }
@@ -134,6 +137,14 @@ export default function App() {
         setIsPlaying(false);
         setCurrentTime(0);
         setClipFinished(true);
+      },
+      onPlaybackStarted: () => {
+        setIsPlaying(true);
+        setAutoplayBlocked(false);
+      },
+      onAutoplayBlocked: () => {
+        setIsPlaying(false);
+        setAutoplayBlocked(true);
       },
       onPlaybackError: (_member, reason) => {
         setIsPlaying(false);
@@ -174,10 +185,22 @@ export default function App() {
       </main>
 
       <div
-        className="fixed bottom-0 right-0 w-[220px] h-[200px] opacity-0 pointer-events-none -z-10 overflow-hidden"
-        aria-hidden="true"
+        className={`fixed overflow-hidden ${
+          autoplayBlocked
+            ? 'bottom-28 right-3 z-[60] w-[280px] h-[236px] max-w-[calc(100vw-24px)] rounded-xl border border-[#FFD600]/50 bg-[#181818] text-white shadow-xl'
+            : 'bottom-0 right-0 w-[220px] h-[200px] opacity-0 pointer-events-none -z-10'
+        }`}
+        aria-hidden={!autoplayBlocked}
       >
-        <div id={YT_HOST_ELEMENT_ID} className="w-full h-full" />
+        {autoplayBlocked && (
+          <p className="px-3 py-2 text-xs font-medium text-[#FFD600]">
+            Playback was blocked. Press Play in the YouTube player.
+          </p>
+        )}
+        <div
+          id={YT_HOST_ELEMENT_ID}
+          className={`w-full ${autoplayBlocked ? 'h-[200px]' : 'h-full'}`}
+        />
       </div>
 
       <FloatingPlayer

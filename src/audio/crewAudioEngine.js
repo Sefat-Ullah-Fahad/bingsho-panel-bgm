@@ -58,6 +58,7 @@ class CrewAudioEngine {
         disablekb: 1,
         fs: 0,
         modestbranding: 1,
+        origin: window.location.origin,
         playsinline: 1,
         rel: 0,
       },
@@ -75,8 +76,23 @@ class CrewAudioEngine {
         },
         onStateChange: (event) => {
           if (!this.currentMember) return;
+          if (event.data === 1) {
+            this.isPlaying = true;
+            this.startTicker();
+            if (this.callbacks.onPlaybackStarted) {
+              this.callbacks.onPlaybackStarted(this.currentMember);
+            }
+          }
           if (event.data === 0 && this.isPlaying) {
             this.finishClip();
+          }
+        },
+        onAutoplayBlocked: () => {
+          if (!this.currentMember) return;
+          this.isPlaying = false;
+          this.stopTickerOnly();
+          if (this.callbacks.onAutoplayBlocked) {
+            this.callbacks.onAutoplayBlocked(this.currentMember);
           }
         },
         onError: (event) => {

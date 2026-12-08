@@ -207,6 +207,20 @@ export const CREW_MEMBERS = [
     youtubeId: 'u0UTPv9AS40',
     youtubeUrl: 'https://youtu.be/u0UTPv9AS40?si=agrlBhI8hSVWXrQ8',
   },
+  {
+    id: 'drestx',
+    name: 'DRESTX',
+    handle: 'muaz.exe',
+    roleCategory: 'CREW-MOD',
+    monogram: 'DR',
+    accentTone: 'ink',
+    trackTitle: 'DRESTX BGM',
+    artist: 'YouTube Short',
+    bpm: 110,
+    duration: CLIP_DURATION_SECONDS,
+    youtubeId: 'mLPIOer-Nuc',
+    youtubeUrl: 'https://youtu.be/mLPIOer-Nuc?si=B6il8sw4_5vqh6VZ',
+  },
 ];
 
 export const ASSIGNED_TRACKS_COUNT = CREW_MEMBERS.filter((m) => m.youtubeId !== null).length;

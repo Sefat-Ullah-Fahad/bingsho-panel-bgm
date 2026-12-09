@@ -134,8 +134,8 @@ export const CREW_MEMBERS = [
     artist: 'YouTube',
     bpm: 110,
     duration: CLIP_DURATION_SECONDS,
-    youtubeId: 'BaLQdeVR9RI',
-    youtubeUrl: 'https://youtu.be/BaLQdeVR9RI?si=sJIZnsnAZWiOS8r3',
+    youtubeId: 'Ejx2seWyzrE',
+    youtubeUrl: 'https://youtube.com/shorts/Ejx2seWyzrE?si=GrShv4ah4DYAalMQ',
   },
   {
     id: 'tang',
@@ -456,8 +456,8 @@ export const CREW_MEMBERS = [
     artist: 'Anirudh Ravichander',
     bpm: 120,
     duration: CLIP_DURATION_SECONDS,
-    youtubeId: '23Ibm7sVTZs',
-    youtubeUrl: 'https://youtu.be/23Ibm7sVTZs?si=4KmCcHge6eI7sW5u',
+    youtubeId: 'stD6l0wo9pk',
+    youtubeUrl: 'https://youtu.be/stD6l0wo9pk?si=UfNJpc34-cC72ePL',
   },
   {
     id: 'm-billah',

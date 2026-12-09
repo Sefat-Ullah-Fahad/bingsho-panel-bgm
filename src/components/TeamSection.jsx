@@ -12,7 +12,7 @@ export function TeamSection({
   playbackError,
   onSelectMember,
 }) {
-  const [selectedRole, setSelectedRole] = useState('ALL');
+  const [selectedRole, setSelectedRole] = useState('CREW-MOD');
 
   const visibleMembers =
     selectedRole === 'ALL'

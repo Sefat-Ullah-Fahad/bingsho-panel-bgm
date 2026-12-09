@@ -27,7 +27,7 @@ export function AboutStatsSection() {
               <strong>Bingsho (Bingsho Shotabdi)</strong> is an art, writing, and non-profit organization community in Bangladesh—and this page celebrates the panel members who keep the server running.
             </p>
             <p>
-              Use the role sorting tabs above to browse between Founder, Controller, Authority, Admin, Spectre, Moderator, and Crew-Mod. Currently all {CREW_MEMBERS.length} active panel members are listed under CREW-MOD with their 30-second YouTube soundtracks ready on click.
+              Use the role tabs to browse Crew-Mod, Moderator, Spectre, Admin, Authority, Controller, and Founder members. Members with assigned tracks have 30-second YouTube soundtracks ready on click.
             </p>
           </div>
         </div>

@@ -165,7 +165,6 @@ export const CREW_MEMBERS = [
     youtubeId: 'Gxoi5MOUV24',
     youtubeUrl: 'https://youtu.be/Gxoi5MOUV24?si=cXvW2Gv288rFCtki',
   },
-  /*
   {
     id: 'murgirbaccha',
     name: 'Murgirbaccha',
@@ -173,14 +172,13 @@ export const CREW_MEMBERS = [
     roleCategory: 'CREW-MOD',
     monogram: 'MG',
     accentTone: 'sand',
-    trackTitle: 'Naulo Suruwat (Sad Ringtone)',
-    artist: 'Stephen Mirrione',
+    trackTitle: 'Murgirbaccha BGM',
+    artist: 'YouTube',
     bpm: 92,
     duration: CLIP_DURATION_SECONDS,
-    youtubeId: '0Gf7LjkTSog',
-    youtubeUrl: 'https://youtube.com/shorts/0Gf7LjkTSog?si=SxIJZlr2zMRumzM4',
+    youtubeId: 'cT2IAeRZL-k',
+    youtubeUrl: 'https://youtu.be/cT2IAeRZL-k?si=6mFCMNBl0edY7SMH',
   },
-  */
   {
     id: 'porosh',
     name: 'Porosh>ポ',

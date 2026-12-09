@@ -12,20 +12,6 @@ export const CLIP_DURATION_SECONDS = 30;
 
 export const CREW_MEMBERS = [
   {
-    id: 'yazoo',
-    name: 'Yazoo',
-    handle: 'nigaaaax1',
-    roleCategory: 'FOUNDER',
-    monogram: 'YZ',
-    accentTone: 'ink',
-    trackTitle: 'Music not added yet',
-    artist: '',
-    bpm: 110,
-    duration: CLIP_DURATION_SECONDS,
-    youtubeId: null,
-    youtubeUrl: null,
-  },
-  {
     id: 'slash',
     name: 'Slash',
     handle: 'fakeslash.',
@@ -246,8 +232,8 @@ export const CREW_MEMBERS = [
     artist: 'YouTube',
     bpm: 110,
     duration: CLIP_DURATION_SECONDS,
-    youtubeId: 'kgo36l2bKsg',
-    youtubeUrl: 'https://youtu.be/kgo36l2bKsg?si=ViJ10_n_YTJSLnMX',
+    youtubeId: 'EgvNC1g37FQ',
+    youtubeUrl: 'https://youtu.be/EgvNC1g37FQ?si=KqJQFqNfQ9sabuC5',
   },
   {
     id: 'ice-cream',

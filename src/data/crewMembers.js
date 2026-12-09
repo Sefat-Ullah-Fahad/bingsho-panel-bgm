@@ -134,8 +134,8 @@ export const CREW_MEMBERS = [
     artist: 'Sama Sama',
     bpm: 128,
     duration: CLIP_DURATION_SECONDS,
-    youtubeId: 'Ql1Wg2k0ybY',
-    youtubeUrl: 'https://youtube.com/shorts/Ql1Wg2k0ybY?si=A3LMTd_YqJkvQVa2',
+    youtubeId: 'iLuNmcEb-As',
+    youtubeUrl: 'https://youtu.be/iLuNmcEb-As?si=W9xBxyXJE73taqr_',
   },
   {
     id: 'tanuv',
